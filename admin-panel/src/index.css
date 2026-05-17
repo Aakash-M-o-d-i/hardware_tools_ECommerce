@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+@layer components {
+    .admin-btn {
+        @apply bg-primary hover:bg-orange-600 text-white font-bold rounded-lg px-6 py-3 transition-all;
+    }
+
+    .admin-input {
+        @apply w-full bg-admin-slate-600 border border-admin-slate-500 rounded-lg px-4 py-3 text-admin-slate-100 placeholder-admin-slate-300 focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm;
+    }
+
+    .admin-card {
+        @apply bg-surface-card border border-admin-slate-500 rounded-xl p-6;
+    }
+
+    .admin-table th {
+        @apply text-left px-6 py-4 text-[10px] font-bold text-admin-slate-200 uppercase tracking-widest bg-admin-slate-600;
+    }
+
+    .admin-table td {
+        @apply px-6 py-4 text-sm border-b border-admin-slate-500;
+    }
+}
